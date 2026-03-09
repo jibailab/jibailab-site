@@ -1,0 +1,37 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>既白｜遗传工作台</h1>
+			<p>
+				面向中文专业用户的遗传资源、教程与工作流入口。
+			</p>
+			<p>
+				这个网站计划逐步整理遗传分析、变异解读、携带者筛查、新生儿筛查等场景中常用的数据库、工具、教程与更新信息，
+				帮助用户更快找到合适资源，并理解什么时候该用、怎么用、有哪些常见误区。
+			</p>
+			<p>
+				第一阶段将优先聚焦两个场景：
+			</p>
+			<ul>
+				<li>携带者筛查 / 生殖遗传</li>
+				<li>新生儿筛查 / 儿科遗传</li>
+			</ul>
+			<p>
+				这是一个持续建设中的项目，后续会加入资源卡、专题教程、更新日志与轻量工具。
+			</p>
+		</main>
+		<Footer />
+	</body>
+</html>
